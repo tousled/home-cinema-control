@@ -6,6 +6,15 @@ The changes that make HCC better for your home cinema, in plain language.
 
 ## [Unreleased]
 
+## [1.5.2] - 2026-12-01
+
+### Fixed
+
+- **Keep HCC selected in Jellyfin.** This fixes the recurring disconnection that caused Jellyfin 12.4 to drop HCC as the Cast target.
+- **Identify your device in Jellyfin.** When setting up automatic interception, HCC shows which devices have an available session. When it sends a movie to your player, it also checks whether playback stopped on the device you started it from.
+- **Stop a movie without it starting again on its own.** HCC ignores Jellyfin updates that could restart a movie you had just stopped.
+- **Keep your subtitle choice.** If you turn off subtitles in Emby or Jellyfin, HCC keeps them off when it starts the movie on your player. For full Blu-ray discs on OPPO or Chinoppo, HCC waits until the movie starts before applying the selected audio and subtitle tracks.
+
 ## [1.5.1] - 2026-11-25
 
 ### Fixed
